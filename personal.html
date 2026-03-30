@@ -1,0 +1,108 @@
+You 3/30/2026 1:55 PM • <!DOCTYPE html>
+<html>
+<head>
+<title>For My Sapna ❤️</title>
+
+<style>
+body {
+background: linear-gradient(to right, #ff758c, #ff7eb3);
+color: white;
+text-align: center;
+font-family: Arial;
+padding-top: 80px;
+overflow: hidden;
+}
+
+h1 {
+font-size: 38px;
+}
+
+p {
+font-size: 20px;
+width: 80%;
+margin: auto;
+}
+
+.heart {
+font-size: 50px;
+animation: beat 1s infinite;
+}
+
+@keyframes beat {
+0% { transform: scale(1); }
+50% { transform: scale(1.3); }
+100% { transform: scale(1); }
+}
+
+button {
+padding: 12px 25px;
+font-size: 18px;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+margin: 20px;
+}
+
+#yesBtn {
+background: white;
+color: #ff4d6d;
+}
+
+#noBtn {
+background: black;
+color: white;
+position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>My Love ❤️</h1>
+
+<p>
+Dear Sapna, <br><br>
+
+From the moment you came into my life, everything changed. 
+You are not just my love, you are my happiness, my peace, my future. 
+
+Every heartbeat of mine says only one thing — 
+<strong>I LOVE YOU ❤️</strong> 
+
+Even when you are far away, I feel you in every breath. 
+I miss you every second 😢 
+
+And today, I just want to ask you something...
+</p>
+
+<br>
+
+<div class="heart">❤️</div>
+
+<h2>Will You Marry Me? 💍</h2>
+
+<button id="yesBtn" onclick="yesClicked()">Yes ❤️</button>
+<button id="noBtn" onmouseover="moveButton()">No 😜</button>
+
+<p id="response"></p>
+
+<script>
+function yesClicked() {
+document.getElementById("response").innerHTML =
+"Yayyy 😍❤️ You made me the happiest person alive! I love you forever 💍❤️";
+}
+
+// Move NO button randomly
+function moveButton() {
+let btn = document.getElementById("noBtn");
+
+let x = Math.random() * window.innerWidth * 0.7;
+let y = Math.random() * window.innerHeight * 0.7;
+
+btn.style.left = x + "px";
+btn.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
